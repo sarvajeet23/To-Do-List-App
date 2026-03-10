@@ -25,8 +25,7 @@ A comprehensive Task Management application built with **Flutter** and **Firebas
 
 ## 📂 Project Structure
 
--   `lib/apis/`: Contains `ApiProvider` for RESTful communication with Firebase.
--   `lib/constant/`: Project-wide constants including API endpoints and strings.
+
 -   `lib/models/`: Data models (e.g., `Task`).
 -   `lib/modules/`: Feature-based modules (Auth, Task, Theme, Splash).
 -   `lib/services/`: Core services (AuthService, NetworkService).
@@ -56,23 +55,9 @@ A comprehensive Task Management application built with **Flutter** and **Firebas
     -   Place your `GoogleService-Info.plist` in `ios/Runner/`.
     -   Update `lib/firebase_options.dart` if necessary.
 
-4.  **Database Configuration**:
-    -   Enable **Realtime Database** in your Firebase Console.
-    -   Update the `baseUrl` in `lib/constant/app_string.dart` with your database URL:
-        ```dart
-        static const baseUrl = "https://your-project-id.firebaseio.com";
-        ```
+  ```
 
 5.  **Run the app**:
     ```bash
     flutter run
     ```
-
-## 📝 API Endpoints (RTDB REST)
-
-The application interacts with Firebase Realtime Database using the following REST structure:
-
--   **Create**: `POST /tasks.json`
--   **Read**: `GET /tasks.json`
--   **Update**: `PATCH /tasks/{taskId}.json`
--   **Delete**: `DELETE /tasks/{taskId}.json`
