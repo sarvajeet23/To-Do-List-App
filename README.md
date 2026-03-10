@@ -1,8 +1,16 @@
 # TaskApp - Flutter Task Management
 
 A comprehensive Task Management application built with **Flutter** and **Firebase**, utilizing **GetX** for state management and **Firebase Realtime Database (REST API)** for data persistence.
+## 🚀 App Screenshots
 
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/4cdbc7e7-6a3a-4c11-a2a0-e97af04c6479" width="250"/>
+  <img src="https://github.com/user-attachments/assets/b37027f5-83eb-4c51-b59d-2c0d549de98f" width="250"/>
+  <img src="https://github.com/user-attachments/assets/cc14a6de-4815-4080-ba36-62057dc11337" width="250"/>
+</p>
 ## 🚀 Features
+
+
 
 -   **Authentication**: Secure login and sign-up using Firebase Auth, including **Google Sign-In**.
 -   **Task Management**:
